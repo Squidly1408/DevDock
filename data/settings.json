@@ -1,0 +1,28 @@
+{
+  "theme": "light",
+  "accent_color": "#8B5CF6",
+  "api_keys": {
+    "anthropic": "",
+    "openai": ""
+  },
+  "default_folders": {
+    "output": "",
+    "templates": "",
+    "projects": ""
+  },
+  "safe_mode": false,
+  "recent_tools": [
+    "linkextractor",
+    "metadatareader",
+    "settingspanel",
+    "readmegenerator",
+    "codeexplainer",
+    "apiplayground",
+    "commitmessagegenerator",
+    "regexgenerator",
+    "promptgenerator",
+    "testgenerator"
+  ],
+  "recent_max": 10,
+  "font_size": 13
+}

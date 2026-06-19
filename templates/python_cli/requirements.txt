@@ -1,0 +1,3 @@
+# Add your dependencies here
+# rich>=13.0.0     # Optional: pretty terminal output
+# typer>=0.9.0    # Optional: alternative to argparse
